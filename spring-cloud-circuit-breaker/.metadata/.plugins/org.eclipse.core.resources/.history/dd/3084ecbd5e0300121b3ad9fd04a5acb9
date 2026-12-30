@@ -1,0 +1,5 @@
+package com.rays.discovery;
+
+public class DiscoveryServerApplication {
+
+}
